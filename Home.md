@@ -36,3 +36,7 @@ A Game Manager was also implemented. As singleton, it would provide accessibilit
 To be able to easily tweak any sound, adding randomized pitch, volume transitioning, and playing different random sounds, the custom script SoundPlayer was added. It was used as manager for an audio source instance, managing all values related to such features.
 
 <img width="808" height="257" alt="image" src="https://github.com/user-attachments/assets/dba3762a-cc1d-4c1a-974d-6db099a093ff" />
+
+# UML Diagram
+To have an overview of the classes implemented, as well as how they communicate with each other, a UML Diagram was created. Clicking the following link will download the PDF of this diagram:
+[Software Architecture.pdf](https://github.com/user-attachments/files/23058669/UML.pdf)
