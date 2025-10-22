@@ -25,3 +25,14 @@ Things like towers and enemies are very similar to one another. As such, the ene
 
 <img width="611" height="329" alt="image" src="https://github.com/user-attachments/assets/80860922-9142-47ad-bfef-bccdadeb90f5" />
 <img width="608" height="296" alt="image" src="https://github.com/user-attachments/assets/370c5ea5-d5b9-4a54-8c15-3a704f0df6dd" />
+
+# Game Manager (Singleton)
+A Game Manager was also implemented. As singleton, it would provide accessibility for general functions such as scene loading and timer actions. This simplified the process of handling the game loop.
+
+<img width="819" height="108" alt="image" src="https://github.com/user-attachments/assets/1e4f9f9d-08a0-41ae-b6e1-793b6a3ec928" />
+
+
+# Sounds
+To be able to easily tweak any sound, adding randomized pitch, volume transitioning, and playing different random sounds, the custom script SoundPlayer was added. It was used as manager for an audio source instance, managing all values related to such features.
+
+<img width="808" height="257" alt="image" src="https://github.com/user-attachments/assets/dba3762a-cc1d-4c1a-974d-6db099a093ff" />
