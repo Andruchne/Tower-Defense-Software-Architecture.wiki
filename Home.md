@@ -1,6 +1,3 @@
-# Description
-This project was created in the context of a study module called "Software Architecture", using the Unity Engine. Goal of this course was to create a Tower Defense game, implementing different systems to seperate responsibilites. As such, design patterns such as observer pattern, event bus, next to singletons were used. The game was to be flexible, reusable, and readable, with enough error tolerance implemented. This wiki will provide a short overview of what functionality was implemented through which manner.
-
 # Waves & Levels
 To easily be able to create new levels from scratch, scriptable objects were used. The wave scriptable object would hold information about what type of enemy would be spawned, in which order, and in what amount. The level on the other hand, holds data about the order of waves, their total amount, as well as what interval they use, when spawning each of the enemies per wave.
 
