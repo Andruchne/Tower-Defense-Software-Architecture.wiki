@@ -1,3 +1,6 @@
+# Intro
+This wiki provides a quick oversight of the most important elements programmed, as well as the manner in which they were implemented.
+
 # Waves & Levels
 To easily be able to create new levels from scratch, scriptable objects were used. The wave scriptable object would hold information about what type of enemy would be spawned, in which order, and in what amount. The level on the other hand, holds data about the order of waves, their total amount, as well as what interval they use, when spawning each of the enemies per wave.
 
